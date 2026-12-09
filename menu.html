@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Delicious Bites</title>
+  <!-- Google Fonts & Font Awesome Icons CDN -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-utensils"></i>
+        <span>Delicious Bites</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="mobile-menu" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="menu.html" class="active"><i class="fa-solid fa-book-open"></i> Menu</a></li>
+        <li><a href="gallery.html"><i class="fa-solid fa-images"></i> Gallery</a></li>
+
+        <li class="dropdown">
+          <a href="#"><i class="fa-solid fa-circle-info"></i> Explore <i class="fa-solid fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="about.html"><i class="fa-solid fa-store"></i> About Us</a></li>
+            <li><a href="chefs.html"><i class="fa-solid fa-kitchen-set"></i> Our Chefs</a></li>
+            <li><a href="testimonials.html"><i class="fa-solid fa-star"></i> Reviews</a></li>
+            <li><a href="blog.html"><i class="fa-solid fa-newspaper"></i> Blog</a></li>
+            <li><a href="faq.html"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+          </ul>
+        </li>
+
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+
+        <li>
+          <a href="reservation.html" class="btn-reserve">
+            <i class="fa-solid fa-calendar-check"></i> Book a Table
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- 1. PAGE BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <h1><i class="fa-solid fa-book-open"></i> Our Menu</h1>
+        <p>Delicious dishes crafted with fresh ingredients and love</p>
+      </div>
+    </section>
+
+    <!-- 2. FULL MENU WITH CATEGORY FILTERS -->
+    <section class="menu-section">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-utensils"></i> Explore Our Dishes</h2>
+        <p class="section-sub">Filter by category to find your favorite meal</p>
+
+        <!-- Category Filter Buttons -->
+        <div class="menu-filters" id="menu-filters">
+          <button type="button" class="filter-btn active" data-filter="all">
+            <i class="fa-solid fa-border-all"></i> All Dishes
+          </button>
+          <button type="button" class="filter-btn" data-filter="starters">
+            <i class="fa-solid fa-leaf"></i> Starters &amp; Salads
+          </button>
+          <button type="button" class="filter-btn" data-filter="italian">
+            <i class="fa-solid fa-pizza-slice"></i> Pizza &amp; Pasta
+          </button>
+          <button type="button" class="filter-btn" data-filter="grill">
+            <i class="fa-solid fa-fire-flame-curved"></i> Burgers &amp; Grill
+          </button>
+          <button type="button" class="filter-btn" data-filter="desserts">
+            <i class="fa-solid fa-cake-candles"></i> Desserts &amp; Drinks
+          </button>
+        </div>
+
+        <!-- Menu Cards Grid -->
+        <div class="grid" id="menu-grid">
+
+          <!-- Italian & Pasta -->
+          <article class="card menu-item-card" data-category="italian">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" alt="Margherita Pizza">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-pizza-slice"></i> Italian</span>
+              <h3>Margherita Pizza</h3>
+              <p>Wood-fired thin crust topped with San Marzano tomatoes, fresh mozzarella &amp; basil.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $12.99</p>
+            </div>
+          </article>
+
+          <article class="card menu-item-card" data-category="grill">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Classic Beef Burger">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-burger"></i> Fast Food</span>
+              <h3>Classic Beef Burger</h3>
+              <p>Flame-grilled double beef patty with aged cheddar, caramelized onions &amp; house sauce.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $9.99</p>
+            </div>
+          </article>
+
+          <article class="card menu-item-card" data-category="italian">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600" alt="Chicken Alfredo Pasta">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-bowl-food"></i> Pasta</span>
+              <h3>Chicken Alfredo Pasta</h3>
+              <p>Fettuccine tossed in rich parmesan cream sauce with herb-grilled chicken strips.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $11.50</p>
+            </div>
+          </article>
+
+          <article class="card menu-item-card" data-category="starters">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600" alt="Caesar Salad">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-leaf"></i> Healthy</span>
+              <h3>Caesar Salad</h3>
+              <p>Crisp romaine lettuce, garlic croutons, shaved parmesan &amp; creamy Caesar dressing.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $7.99</p>
+            </div>
+          </article>
+
+          <article class="card menu-item-card" data-category="grill">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600" alt="Ribeye Grilled Steak">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-fire-flame-curved"></i> Grill</span>
+              <h3>Ribeye Grilled Steak</h3>
+              <p>Tender prime steak seared with rosemary butter, served with mashed potatoes &amp; veggies.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $18.99</p>
+            </div>
+          </article>
+
+          <article class="card menu-item-card" data-category="desserts">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="Chocolate Lava Cake">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-cake-candles"></i> Dessert</span>
+              <h3>Chocolate Lava Cake</h3>
+              <p>Warm dark chocolate cake with a molten fudge center, served with vanilla bean ice cream.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $6.99</p>
+            </div>
+          </article>
+
+          <!-- Extra Starters & Mains -->
+          <article class="card menu-item-card" data-category="starters">
+            <img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=600" alt="Crispy Honey Wings">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-drumstick-bite"></i> Starter</span>
+              <h3>Crispy Honey Wings</h3>
+              <p>Golden fried chicken wings glazed in smoky honey-garlic sauce with ranch dip.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $8.50</p>
+            </div>
+          </article>
+
+          <article class="card menu-item-card" data-category="italian">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Pepperoni Feast Pizza">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-pizza-slice"></i> Italian</span>
+              <h3>Pepperoni Feast Pizza</h3>
+              <p>Loaded with Halal beef pepperoni, melted mozzarella, oregano &amp; spicy chili flakes.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $14.50</p>
+            </div>
+          </article>
+
+          <article class="card menu-item-card" data-category="grill">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600" alt="Smoky BBQ Platter">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-fire-burner"></i> BBQ Grill</span>
+              <h3>Smoky BBQ Platter</h3>
+              <p>Charcoal-grilled chicken tikka, seekh kababs, garlic naan &amp; mint chutney.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $16.99</p>
+            </div>
+          </article>
+
+          <article class="card menu-item-card" data-category="starters">
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600" alt="Roasted Tomato Soup">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-mug-hot"></i> Soup</span>
+              <h3>Roasted Tomato Basil Soup</h3>
+              <p>Velvety slow-roasted tomato soup topped with fresh cream and toasted garlic bread.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $5.99</p>
+            </div>
+          </article>
+
+          <article class="card menu-item-card" data-category="desserts">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600" alt="Classic Tiramisu">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-cake-candles"></i> Dessert</span>
+              <h3>Classic Tiramisu</h3>
+              <p>Layers of espresso-soaked ladyfingers, whipped mascarpone cream &amp; cocoa dust.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $7.50</p>
+            </div>
+          </article>
+
+          <article class="card menu-item-card" data-category="desserts">
+            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600" alt="Mint Margarita">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-martini-glass-citrus"></i> Beverage</span>
+              <h3>Fresh Mint Margarita</h3>
+              <p>Chilled blend of garden-fresh mint leaves, tangy lime juice &amp; crushed ice.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $4.50</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CHEF'S COMBO DEALS -->
+    <section class="combos-section alt-bg">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-star"></i> Special Combo Deals</h2>
+        <p class="section-sub">Value meals crafted for couples, friends &amp; family feasts</p>
+
+        <div class="grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-user-group"></i>
+            </div>
+            <h3>Duo Date Night</h3>
+            <p>1 Large Margherita Pizza, 1 Caesar Salad, 2 Mint Margaritas &amp; 1 Lava Cake — <strong>$28.99</strong></p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-people-roof"></i>
+            </div>
+            <h3>Family Feast Box</h3>
+            <p>2 Classic Burgers, 1 Alfredo Pasta, 12 Crispy Wings &amp; 4 Drinks — <strong>$39.99</strong></p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-fire-burner"></i>
+            </div>
+            <h3>Grill Master Platter</h3>
+            <p>1 Ribeye Steak, 1 Smoky BBQ Platter, Garlic Bread &amp; 2 Tiramisu — <strong>$44.99</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CTA BANNER -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2><i class="fa-solid fa-calendar-check"></i> Craving Your Favorites?</h2>
+        <p>Book your table now for a fresh dine-in experience or contact us for custom catering orders.</p>
+        <div class="hero-buttons">
+          <a href="reservation.html" class="btn"><i class="fa-solid fa-calendar-check"></i> Reserve a Table</a>
+          <a href="contact.html" class="btn btn-secondary"><i class="fa-solid fa-phone"></i> Order / Inquiry</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <a href="index.html" class="footer-logo">
+          <i class="fa-solid fa-utensils"></i>
+          <span>Delicious Bites</span>
+        </a>
+        <p>Serving happiness on every plate since 2010.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-link"></i> Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+          <li><a href="menu.html"><i class="fa-solid fa-angle-right"></i> Menu</a></li>
+          <li><a href="gallery.html"><i class="fa-solid fa-angle-right"></i> Gallery</a></li>
+          <li><a href="reservation.html"><i class="fa-solid fa-angle-right"></i> Reservation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-headset"></i> Information</h3>
+        <ul class="footer-links">
+          <li><a href="chefs.html"><i class="fa-solid fa-angle-right"></i> Chefs</a></li>
+          <li><a href="testimonials.html"><i class="fa-solid fa-angle-right"></i> Reviews</a></li>
+          <li><a href="blog.html"><i class="fa-solid fa-angle-right"></i> Blog</a></li>
+          <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact</a></li>
+          <li><a href="faq.html"><i class="fa-solid fa-angle-right"></i> FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-address-book"></i> Contact Info</h3>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> 123 Food Street, Lahore</li>
+          <li><i class="fa-solid fa-phone"></i> +92 300 1234567</li>
+          <li><i class="fa-solid fa-envelope"></i> info@deliciousbites.com</li>
+          <li><i class="fa-solid fa-clock"></i> Mon - Sun: 12:00 PM - 11:30 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p><i class="fa-regular fa-copyright"></i> 2026 Delicious Bites. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu & Category Filter Script -->
+  <script>
+    const menuToggle = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+    if (menuToggle && navLinks) {
+      menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+      });
+    }
+
+    // Menu Category Filtering
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const menuCards = document.querySelectorAll('.menu-item-card');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        const selected = button.getAttribute('data-filter');
+        menuCards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          if (selected === 'all' || category === selected) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

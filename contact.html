@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Delicious Bites</title>
+  <!-- Google Fonts & Font Awesome Icons CDN -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-utensils"></i>
+        <span>Delicious Bites</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="mobile-menu" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="menu.html"><i class="fa-solid fa-book-open"></i> Menu</a></li>
+        <li><a href="gallery.html"><i class="fa-solid fa-images"></i> Gallery</a></li>
+
+        <li class="dropdown">
+          <a href="#"><i class="fa-solid fa-circle-info"></i> Explore <i class="fa-solid fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="about.html"><i class="fa-solid fa-store"></i> About Us</a></li>
+            <li><a href="chefs.html"><i class="fa-solid fa-kitchen-set"></i> Our Chefs</a></li>
+            <li><a href="testimonials.html"><i class="fa-solid fa-star"></i> Reviews</a></li>
+            <li><a href="blog.html"><i class="fa-solid fa-newspaper"></i> Blog</a></li>
+            <li><a href="faq.html"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+          </ul>
+        </li>
+
+        <li><a href="contact.html" class="active"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+
+        <li>
+          <a href="reservation.html" class="btn-reserve">
+            <i class="fa-solid fa-calendar-check"></i> Book a Table
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- 1. PAGE BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <h1><i class="fa-solid fa-envelope"></i> Contact Us</h1>
+        <p>We'd love to hear from you — questions, catering &amp; feedback</p>
+      </div>
+    </section>
+
+    <!-- 2. CONTACT INFO & FORM SECTION -->
+    <section class="contact-section">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-paper-plane"></i> Get in Touch</h2>
+        <p class="section-sub">Reach out directly or send us a message below</p>
+
+        <div class="contact-wrap">
+          <!-- Contact Info Cards -->
+          <div class="contact-info-grid">
+            <div class="info-card">
+              <i class="fa-solid fa-location-dot"></i>
+              <h3>Our Location</h3>
+              <p>123 Food Street, Gawalmandi, Lahore, Pakistan</p>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-phone"></i>
+              <h3>Phone &amp; WhatsApp</h3>
+              <p>+92 300 1234567 / +92 42 37654321</p>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-envelope-open-text"></i>
+              <h3>Email Address</h3>
+              <p>info@deliciousbites.com</p>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-clock"></i>
+              <h3>Opening Hours</h3>
+              <p>Mon - Sun: 12:00 PM - 11:30 PM</p>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="form-box">
+            <form id="contact-form" action="#" method="post">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="full-name"><i class="fa-solid fa-user"></i> Full Name</label>
+                  <input type="text" id="full-name" name="full_name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="phone"><i class="fa-solid fa-phone"></i> Phone Number</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+92 300 0000000">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="inquiry-type"><i class="fa-solid fa-list"></i> Inquiry Type</label>
+                  <select id="inquiry-type" name="inquiry_type">
+                    <option value="general">General Question</option>
+                    <option value="catering">Event &amp; Catering</option>
+                    <option value="feedback">Dining Feedback</option>
+                    <option value="delivery">Takeaway &amp; Delivery</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject"><i class="fa-solid fa-tag"></i> Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="How can we help you?">
+              </div>
+
+              <div class="form-group">
+                <label for="message"><i class="fa-solid fa-message"></i> Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+
+              <!-- Form Success Alert -->
+              <div class="form-alert" id="contact-alert" role="status">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Thank you! Your message has been sent. Our team will reply shortly.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. DIRECT SUPPORT CHANNELS -->
+    <section class="support-section alt-bg">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-headset"></i> Direct Departments</h2>
+        <p class="section-sub">Connect directly with the right team for faster assistance</p>
+
+        <div class="grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <h3>Instant WhatsApp Desk</h3>
+            <p>Quick takeaway orders, live table availability, and directions at <strong>+92 300 1234567</strong>.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-champagne-glasses"></i>
+            </div>
+            <h3>Catering &amp; Private Events</h3>
+            <p>Planning a birthday, wedding dinner, or corporate event? Email <strong>events@deliciousbites.com</strong>.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-circle-question"></i>
+            </div>
+            <h3>Common Questions</h3>
+            <p>Need quick info on Halal certification, parking, or group bookings? Check our <a href="faq.html" class="read-more">FAQ Page <i class="fa-solid fa-arrow-right"></i></a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. GOOGLE MAP LOCATION -->
+    <section class="map-section">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-map-location-dot"></i> Find Us on the Map</h2>
+        <p class="section-sub">Located in the heart of Food Street, Lahore with dedicated valet parking</p>
+
+        <div class="map-frame">
+          <iframe
+            title="Delicious Bites Lahore Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3399.048791878516!2d74.316873315152!3d31.57770498135076!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39191ca7d960f917%3A0x2b3e3b3b3b3b3b3b!2sFood%20Street%20Fort%20Road%2C%20Lahore!5e0!3m2!1sen!2spk!4v1700000000000"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CTA BANNER -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2><i class="fa-solid fa-calendar-check"></i> Prefer to Book a Table Directly?</h2>
+        <p>Skip the wait and reserve your table online in under a minute.</p>
+        <div class="hero-buttons">
+          <a href="reservation.html" class="btn"><i class="fa-solid fa-calendar-check"></i> Book a Table Now</a>
+          <a href="menu.html" class="btn btn-secondary"><i class="fa-solid fa-book-open"></i> View Menu</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <a href="index.html" class="footer-logo">
+          <i class="fa-solid fa-utensils"></i>
+          <span>Delicious Bites</span>
+        </a>
+        <p>Serving happiness on every plate since 2010.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-link"></i> Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+          <li><a href="menu.html"><i class="fa-solid fa-angle-right"></i> Menu</a></li>
+          <li><a href="gallery.html"><i class="fa-solid fa-angle-right"></i> Gallery</a></li>
+          <li><a href="reservation.html"><i class="fa-solid fa-angle-right"></i> Reservation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-headset"></i> Information</h3>
+        <ul class="footer-links">
+          <li><a href="chefs.html"><i class="fa-solid fa-angle-right"></i> Chefs</a></li>
+          <li><a href="testimonials.html"><i class="fa-solid fa-angle-right"></i> Reviews</a></li>
+          <li><a href="blog.html"><i class="fa-solid fa-angle-right"></i> Blog</a></li>
+          <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact</a></li>
+          <li><a href="faq.html"><i class="fa-solid fa-angle-right"></i> FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-address-book"></i> Contact Info</h3>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> 123 Food Street, Lahore</li>
+          <li><i class="fa-solid fa-phone"></i> +92 300 1234567</li>
+          <li><i class="fa-solid fa-envelope"></i> info@deliciousbites.com</li>
+          <li><i class="fa-solid fa-clock"></i> Mon - Sun: 12:00 PM - 11:30 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p><i class="fa-regular fa-copyright"></i> 2026 Delicious Bites. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu & Contact Form Script -->
+  <script>
+    const menuToggle = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+    if (menuToggle && navLinks) {
+      menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+      });
+    }
+
+    const contactForm = document.getElementById('contact-form');
+    const contactAlert = document.getElementById('contact-alert');
+    if (contactForm && contactAlert) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        contactAlert.classList.add('show');
+        contactForm.reset();
+      });
+    }
+  </script>
+
+</body>
+</html>

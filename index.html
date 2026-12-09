@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicious Bites | Home</title>
+  <!-- Google Fonts & Font Awesome Icons CDN -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-utensils"></i>
+        <span>Delicious Bites</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="mobile-menu" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="menu.html"><i class="fa-solid fa-book-open"></i> Menu</a></li>
+        <li><a href="gallery.html"><i class="fa-solid fa-images"></i> Gallery</a></li>
+
+        <li class="dropdown">
+          <a href="#"><i class="fa-solid fa-circle-info"></i> Explore <i class="fa-solid fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="about.html"><i class="fa-solid fa-store"></i> About Us</a></li>
+            <li><a href="chefs.html"><i class="fa-solid fa-kitchen-set"></i> Our Chefs</a></li>
+            <li><a href="testimonials.html"><i class="fa-solid fa-star"></i> Reviews</a></li>
+            <li><a href="blog.html"><i class="fa-solid fa-newspaper"></i> Blog</a></li>
+            <li><a href="faq.html"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+          </ul>
+        </li>
+
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+
+        <li>
+          <a href="reservation.html" class="btn-reserve">
+            <i class="fa-solid fa-calendar-check"></i> Book a Table
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="fa-solid fa-award"></i> Serving Since 2010</span>
+        <h1>Welcome to Delicious Bites</h1>
+        <p>Experience the taste of authentic flavors prepared by world-class chefs.</p>
+        <div class="hero-buttons">
+          <a href="menu.html" class="btn"><i class="fa-solid fa-book-open"></i> Explore Our Menu</a>
+          <a href="reservation.html" class="btn btn-secondary"><i class="fa-solid fa-calendar-check"></i> Book a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. WHY CHOOSE US / KEY FEATURES -->
+    <section class="features-section">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-sparkles"></i> Why Choose Us</h2>
+        <p class="section-sub">Our promise of freshness, quality, and speed on every order</p>
+
+        <div class="grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+            <h3>100% Fresh Ingredients</h3>
+            <p>Farm-to-table organic produce sourced fresh every morning.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <h3>World-Class Chefs</h3>
+            <p>Award-winning culinary masters with decades of experience.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <h3>Fast &amp; Hot Delivery</h3>
+            <p>Quick doorstep delivery with hygienic, temperature-safe packaging.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT US SECTION -->
+    <section class="about-section alt-bg">
+      <div class="container">
+        <div class="about-wrap">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800" alt="Delicious Bites Restaurant">
+          <div class="about-text">
+            <span class="section-subtitle"><i class="fa-solid fa-store"></i> About Us</span>
+            <h2>Our Culinary Journey Since 2010</h2>
+            <p>Delicious Bites was founded with a simple dream — to bring people together over unforgettable food. What started as a small family kitchen has grown into Lahore's favorite dining destination.</p>
+            <p>Every dish is crafted with love, authentic spices, and the finest local ingredients to make your meal memorable.</p>
+            <a href="about.html" class="btn"><i class="fa-solid fa-arrow-right"></i> Read Our Full Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MENU / SPECIALTIES SECTION -->
+    <section class="specialties-section">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-fire-flame-curved"></i> Our Specialties</h2>
+        <p class="section-sub">Handpicked signature dishes from our menu</p>
+
+        <div class="grid">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" alt="Wood-Fired Pizza">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-pizza-slice"></i> Italian</span>
+              <h3>Wood-Fired Pizza</h3>
+              <p>Fresh dough, rich tomato sauce &amp; mozzarella.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $12.99</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Classic Burger">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-burger"></i> Fast Food</span>
+              <h3>Classic Burger</h3>
+              <p>Juicy beef patty with fresh veggies &amp; cheese.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $9.99</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600" alt="Creamy Pasta">
+            <div class="card-body">
+              <span class="dish-category"><i class="fa-solid fa-bowl-food"></i> Pasta</span>
+              <h3>Creamy Pasta</h3>
+              <p>Italian pasta in signature creamy white sauce.</p>
+              <p class="price"><i class="fa-solid fa-tag"></i> $11.50</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-center-btn">
+          <a href="menu.html" class="btn"><i class="fa-solid fa-book-open"></i> Explore Full Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PHOTO GALLERY PREVIEW SECTION -->
+    <section class="gallery-section alt-bg">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-camera-retro"></i> Our Gallery</h2>
+        <p class="section-sub">Glimpses of our ambiance and culinary creations</p>
+
+        <div class="grid">
+          <div class="card gallery-card">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600" alt="Dining Hall">
+          </div>
+          <div class="card gallery-card">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600" alt="Fine Dining Setup">
+          </div>
+          <div class="card gallery-card">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600" alt="Signature Dish Preparation">
+          </div>
+        </div>
+
+        <div class="section-center-btn">
+          <a href="gallery.html" class="btn"><i class="fa-solid fa-images"></i> View Full Gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. OUR CHEFS SECTION -->
+    <section class="chefs-section">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-kitchen-set"></i> Meet Our Master Chefs</h2>
+        <p class="section-sub">The culinary artists behind every unforgettable dish</p>
+
+        <div class="grid">
+          <article class="card chef-card">
+            <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?w=600" alt="Chef Ahmed Khan">
+            <div class="card-body">
+              <span class="chef-role"><i class="fa-solid fa-utensils"></i> Head Chef</span>
+              <h3>Chef Ahmed Khan</h3>
+              <p>15 years of experience in authentic Italian &amp; continental cuisine.</p>
+            </div>
+          </article>
+
+          <article class="card chef-card">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600" alt="Chef Sara Ali">
+            <div class="card-body">
+              <span class="chef-role"><i class="fa-solid fa-cake-candles"></i> Pastry Specialist</span>
+              <h3>Chef Sara Ali</h3>
+              <p>Renowned for her artisan cakes and warm molten chocolate desserts.</p>
+            </div>
+          </article>
+
+          <article class="card chef-card">
+            <img src="https://images.unsplash.com/photo-1595475207225-428b62bda831?w=600" alt="Chef Usman Raza">
+            <div class="card-body">
+              <span class="chef-role"><i class="fa-solid fa-fire-burner"></i> Grill Expert</span>
+              <h3>Chef Usman Raza</h3>
+              <p>Master of wood-fired steaks, smoky BBQs, and signature marinades.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-center-btn">
+          <a href="chefs.html" class="btn"><i class="fa-solid fa-users"></i> Meet All Chefs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CUSTOMER REVIEWS / TESTIMONIALS SECTION -->
+    <section class="testimonials-section alt-bg">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-star"></i> What Our Guests Say</h2>
+        <p class="section-sub">Real feedback from happy food lovers</p>
+
+        <div class="grid">
+          <article class="card review-card">
+            <div class="card-body">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>"Amazing food and excellent service! The pasta was absolutely delicious."</p>
+              <p class="reviewer"><i class="fa-solid fa-user"></i> Ali Hassan</p>
+            </div>
+          </article>
+
+          <article class="card review-card">
+            <div class="card-body">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>"Best restaurant in town! The ambiance is perfect for family dinners."</p>
+              <p class="reviewer"><i class="fa-solid fa-user"></i> Fatima Noor</p>
+            </div>
+          </article>
+
+          <article class="card review-card">
+            <div class="card-body">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </div>
+              <p>"Loved the desserts! Chocolate lava cake is an absolute must-try."</p>
+              <p class="reviewer"><i class="fa-solid fa-user"></i> Ahmed Raza</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-center-btn">
+          <a href="testimonials.html" class="btn"><i class="fa-solid fa-comments"></i> Read All Reviews</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. LATEST BLOG SECTION -->
+    <section class="blog-section">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-newspaper"></i> Latest From Our Blog</h2>
+        <p class="section-sub">Kitchen secrets, recipes &amp; healthy food guides</p>
+
+        <div class="grid">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600" alt="5 Tips for Perfect Pasta">
+            <div class="card-body">
+              <span class="blog-meta"><i class="fa-regular fa-calendar"></i> Chef's Tips</span>
+              <h3>5 Tips for Perfect Pasta</h3>
+              <p>Learn how to cook pasta like a professional chef at home.</p>
+              <a href="blog.html" class="read-more"><i class="fa-solid fa-arrow-right"></i> Read Article</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600" alt="Healthy Eating Guide">
+            <div class="card-body">
+              <span class="blog-meta"><i class="fa-solid fa-leaf"></i> Nutrition</span>
+              <h3>Healthy Eating Guide</h3>
+              <p>Simple ways to make your daily meals fresher and healthier.</p>
+              <a href="blog.html" class="read-more"><i class="fa-solid fa-arrow-right"></i> Read Article</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?w=600" alt="The Art of Plating">
+            <div class="card-body">
+              <span class="blog-meta"><i class="fa-solid fa-utensils"></i> Culinary Art</span>
+              <h3>The Art of Plating</h3>
+              <p>Why visual presentation matters in modern fine dining.</p>
+              <a href="blog.html" class="read-more"><i class="fa-solid fa-arrow-right"></i> Read Article</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-center-btn">
+          <a href="blog.html" class="btn"><i class="fa-solid fa-newspaper"></i> Visit Our Blog</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. QUICK FAQ PREVIEW SECTION -->
+    <section class="faq-section alt-bg">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-circle-question"></i> Frequently Asked Questions</h2>
+        <p class="section-sub">Quick answers before you visit us</p>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3><i class="fa-solid fa-clock"></i> What are your opening hours?</h3>
+            <p>We are open daily from 11:00 AM to 11:30 PM, including weekends and public holidays.</p>
+          </div>
+          <div class="faq-item">
+            <h3><i class="fa-solid fa-calendar-check"></i> Do I need a table reservation?</h3>
+            <p>Walk-ins are always welcome, though weekend reservations are recommended to avoid waiting.</p>
+          </div>
+          <div class="faq-item">
+            <h3><i class="fa-solid fa-leaf"></i> Do you offer vegetarian and Halal options?</h3>
+            <p>Yes, our entire kitchen is 100% Halal and we offer a dedicated selection of vegetarian dishes.</p>
+          </div>
+        </div>
+
+        <div class="section-center-btn">
+          <a href="faq.html" class="btn"><i class="fa-solid fa-circle-question"></i> View All FAQs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. RESERVATION CALL-TO-ACTION BANNER -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2><i class="fa-solid fa-champagne-glasses"></i> Ready for an Unforgettable Meal?</h2>
+        <p>Reserve your table online in seconds or reach out to us for private family events and catering.</p>
+        <div class="hero-buttons">
+          <a href="reservation.html" class="btn"><i class="fa-solid fa-calendar-check"></i> Book a Table Now</a>
+          <a href="contact.html" class="btn btn-secondary"><i class="fa-solid fa-envelope"></i> Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <a href="index.html" class="footer-logo">
+          <i class="fa-solid fa-utensils"></i>
+          <span>Delicious Bites</span>
+        </a>
+        <p>Serving happiness on every plate since 2010.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-link"></i> Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+          <li><a href="menu.html"><i class="fa-solid fa-angle-right"></i> Menu</a></li>
+          <li><a href="gallery.html"><i class="fa-solid fa-angle-right"></i> Gallery</a></li>
+          <li><a href="reservation.html"><i class="fa-solid fa-angle-right"></i> Reservation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-headset"></i> Information</h3>
+        <ul class="footer-links">
+          <li><a href="chefs.html"><i class="fa-solid fa-angle-right"></i> Chefs</a></li>
+          <li><a href="testimonials.html"><i class="fa-solid fa-angle-right"></i> Reviews</a></li>
+          <li><a href="blog.html"><i class="fa-solid fa-angle-right"></i> Blog</a></li>
+          <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact</a></li>
+          <li><a href="faq.html"><i class="fa-solid fa-angle-right"></i> FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-address-book"></i> Contact Info</h3>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> 123 Food Street, Lahore</li>
+          <li><i class="fa-solid fa-phone"></i> +92 300 1234567</li>
+          <li><i class="fa-solid fa-envelope"></i> info@deliciousbites.com</li>
+          <li><i class="fa-solid fa-clock"></i> Mon - Sun: 12:00 PM - 11:30 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p><i class="fa-regular fa-copyright"></i> 2026 Delicious Bites. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu Toggle Script -->
+  <script>
+    const menuToggle = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+    if (menuToggle && navLinks) {
+      menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+      });
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Delicious Bites</title>
+  <!-- Google Fonts & Font Awesome Icons CDN -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-utensils"></i>
+        <span>Delicious Bites</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="mobile-menu" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="menu.html"><i class="fa-solid fa-book-open"></i> Menu</a></li>
+        <li><a href="gallery.html" class="active"><i class="fa-solid fa-images"></i> Gallery</a></li>
+
+        <li class="dropdown">
+          <a href="#"><i class="fa-solid fa-circle-info"></i> Explore <i class="fa-solid fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="about.html"><i class="fa-solid fa-store"></i> About Us</a></li>
+            <li><a href="chefs.html"><i class="fa-solid fa-kitchen-set"></i> Our Chefs</a></li>
+            <li><a href="testimonials.html"><i class="fa-solid fa-star"></i> Reviews</a></li>
+            <li><a href="blog.html"><i class="fa-solid fa-newspaper"></i> Blog</a></li>
+            <li><a href="faq.html"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+          </ul>
+        </li>
+
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+
+        <li>
+          <a href="reservation.html" class="btn-reserve">
+            <i class="fa-solid fa-calendar-check"></i> Book a Table
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- 1. PAGE BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <h1><i class="fa-solid fa-images"></i> Our Gallery</h1>
+        <p>Glimpses of our food, ambiance &amp; memorable celebrations</p>
+      </div>
+    </section>
+
+    <!-- 2. PHOTO GALLERY WITH FILTERS & LIGHTBOX -->
+    <section class="gallery-section">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-camera-retro"></i> Photo Gallery</h2>
+        <p class="section-sub">Click any photo to view full screen or filter by collection</p>
+
+        <!-- Filter Buttons (Uses existing .menu-filters & .filter-btn styles) -->
+        <div class="menu-filters" id="gallery-filters">
+          <button type="button" class="filter-btn active" data-filter="all">
+            <i class="fa-solid fa-border-all"></i> All Photos
+          </button>
+          <button type="button" class="filter-btn" data-filter="ambiance">
+            <i class="fa-solid fa-champagne-glasses"></i> Ambiance &amp; Dining
+          </button>
+          <button type="button" class="filter-btn" data-filter="dishes">
+            <i class="fa-solid fa-utensils"></i> Signature Dishes
+          </button>
+          <button type="button" class="filter-btn" data-filter="kitchen">
+            <i class="fa-solid fa-fire-burner"></i> Kitchen &amp; Events
+          </button>
+        </div>
+
+        <div class="grid" id="gallery-grid">
+          <div class="card gallery-card" data-category="ambiance" data-title="Main Restaurant Dining Hall">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800" alt="Restaurant Dining Hall">
+            <div class="gallery-overlay">
+              <span><i class="fa-solid fa-magnifying-glass-plus"></i> Main Dining Hall</span>
+            </div>
+          </div>
+
+          <div class="card gallery-card" data-category="ambiance" data-title="Fine Dining Table Setup">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800" alt="Fine Dining Table Setup">
+            <div class="gallery-overlay">
+              <span><i class="fa-solid fa-magnifying-glass-plus"></i> Fine Dining Setup</span>
+            </div>
+          </div>
+
+          <div class="card gallery-card" data-category="dishes" data-title="Wood-Fired Artisan Pizza">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800" alt="Wood-Fired Pizza">
+            <div class="gallery-overlay">
+              <span><i class="fa-solid fa-magnifying-glass-plus"></i> Wood-Fired Pizza</span>
+            </div>
+          </div>
+
+          <div class="card gallery-card" data-category="kitchen" data-title="Chef Plating Special Dish">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800" alt="Chef Preparing Special Dish">
+            <div class="gallery-overlay">
+              <span><i class="fa-solid fa-magnifying-glass-plus"></i> Live Culinary Plating</span>
+            </div>
+          </div>
+
+          <div class="card gallery-card" data-category="ambiance" data-title="Evening Lounge & Warm Lighting">
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800" alt="Evening Lounge Ambiance">
+            <div class="gallery-overlay">
+              <span><i class="fa-solid fa-magnifying-glass-plus"></i> Evening Lounge Ambiance</span>
+            </div>
+          </div>
+
+          <div class="card gallery-card" data-category="dishes" data-title="Prime Ribeye Steak & Herbs">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800" alt="Prime Ribeye Steak">
+            <div class="gallery-overlay">
+              <span><i class="fa-solid fa-magnifying-glass-plus"></i> Prime Ribeye Steak</span>
+            </div>
+          </div>
+
+          <div class="card gallery-card" data-category="ambiance" data-title="Cozy Family Seating Area">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800" alt="Cozy Seating Area">
+            <div class="gallery-overlay">
+              <span><i class="fa-solid fa-magnifying-glass-plus"></i> Cozy Family Seating</span>
+            </div>
+          </div>
+
+          <div class="card gallery-card" data-category="dishes" data-title="Warm Chocolate Lava Dessert">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800" alt="Chocolate Lava Cake">
+            <div class="gallery-overlay">
+              <span><i class="fa-solid fa-magnifying-glass-plus"></i> Molten Chocolate Lava</span>
+            </div>
+          </div>
+
+          <div class="card gallery-card" data-category="kitchen" data-title="Private Banquet & Celebration Table">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800" alt="Restaurant Interior Banquet">
+            <div class="gallery-overlay">
+              <span><i class="fa-solid fa-magnifying-glass-plus"></i> Private Event Hall</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HOST YOUR EVENTS SECTION -->
+    <section class="events-section alt-bg">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-champagne-glasses"></i> Spaces &amp; Gatherings</h2>
+        <p class="section-sub">Designed for every occasion from casual lunches to grand family dinners</p>
+
+        <div class="grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-people-roof"></i>
+            </div>
+            <h3>Family Dining Hall</h3>
+            <p>Spacious, comfortable booth seating with warm ambiance tailored for relaxed family meals.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-cake-candles"></i>
+            </div>
+            <h3>Birthdays &amp; Celebrations</h3>
+            <p>Custom table decor, group platters, and dedicated service to make your milestones unforgettable.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <h3>Corporate Lunches</h3>
+            <p>Quiet private corner seating with fast set-menu service ideal for business meetings and team dinners.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CTA BANNER -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2><i class="fa-solid fa-camera"></i> Experience It In Person</h2>
+        <p>Reserve your favorite table today and create delicious memories with family and friends.</p>
+        <div class="hero-buttons">
+          <a href="reservation.html" class="btn"><i class="fa-solid fa-calendar-check"></i> Book a Table</a>
+          <a href="menu.html" class="btn btn-secondary"><i class="fa-solid fa-book-open"></i> Explore Menu</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close Preview">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightbox-img">
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <a href="index.html" class="footer-logo">
+          <i class="fa-solid fa-utensils"></i>
+          <span>Delicious Bites</span>
+        </a>
+        <p>Serving happiness on every plate since 2010.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-link"></i> Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+          <li><a href="menu.html"><i class="fa-solid fa-angle-right"></i> Menu</a></li>
+          <li><a href="gallery.html"><i class="fa-solid fa-angle-right"></i> Gallery</a></li>
+          <li><a href="reservation.html"><i class="fa-solid fa-angle-right"></i> Reservation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-headset"></i> Information</h3>
+        <ul class="footer-links">
+          <li><a href="chefs.html"><i class="fa-solid fa-angle-right"></i> Chefs</a></li>
+          <li><a href="testimonials.html"><i class="fa-solid fa-angle-right"></i> Reviews</a></li>
+          <li><a href="blog.html"><i class="fa-solid fa-angle-right"></i> Blog</a></li>
+          <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact</a></li>
+          <li><a href="faq.html"><i class="fa-solid fa-angle-right"></i> FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-address-book"></i> Contact Info</h3>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> 123 Food Street, Lahore</li>
+          <li><i class="fa-solid fa-phone"></i> +92 300 1234567</li>
+          <li><i class="fa-solid fa-envelope"></i> info@deliciousbites.com</li>
+          <li><i class="fa-solid fa-clock"></i> Mon - Sun: 12:00 PM - 11:30 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p><i class="fa-regular fa-copyright"></i> 2026 Delicious Bites. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu, Gallery Filter & Lightbox Script -->
+  <script>
+    const menuToggle = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+    if (menuToggle && navLinks) {
+      menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+      });
+    }
+
+    // Gallery Category Filter
+    const filterButtons = document.querySelectorAll('#gallery-filters .filter-btn');
+    const galleryCards = document.querySelectorAll('#gallery-grid .gallery-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+        galleryCards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          card.style.display = (filter === 'all' || category === filter) ? 'flex' : 'none';
+        });
+      });
+    });
+
+    // Lightbox Preview
+    const lightbox = document.getElementById('lightbox-modal');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxClose = document.getElementById('lightbox-close');
+
+    galleryCards.forEach(card => {
+      card.addEventListener('click', () => {
+        const img = card.querySelector('img');
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.textContent = card.getAttribute('data-title') || img.alt;
+        lightbox.classList.add('open');
+      });
+    });
+
+    const closeLightbox = () => lightbox.classList.remove('open');
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+
+</body>
+</html>

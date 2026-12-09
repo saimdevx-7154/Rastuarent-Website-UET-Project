@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservation | Delicious Bites</title>
+  <!-- Google Fonts & Font Awesome Icons CDN -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-utensils"></i>
+        <span>Delicious Bites</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="mobile-menu" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="menu.html"><i class="fa-solid fa-book-open"></i> Menu</a></li>
+        <li><a href="gallery.html"><i class="fa-solid fa-images"></i> Gallery</a></li>
+
+        <li class="dropdown">
+          <a href="#"><i class="fa-solid fa-circle-info"></i> Explore <i class="fa-solid fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="about.html"><i class="fa-solid fa-store"></i> About Us</a></li>
+            <li><a href="chefs.html"><i class="fa-solid fa-kitchen-set"></i> Our Chefs</a></li>
+            <li><a href="testimonials.html"><i class="fa-solid fa-star"></i> Reviews</a></li>
+            <li><a href="blog.html"><i class="fa-solid fa-newspaper"></i> Blog</a></li>
+            <li><a href="faq.html"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+          </ul>
+        </li>
+
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+
+        <li>
+          <a href="reservation.html" class="btn-reserve active">
+            <i class="fa-solid fa-calendar-check"></i> Book a Table
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- 1. PAGE BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <h1><i class="fa-solid fa-calendar-check"></i> Book a Table</h1>
+        <p>Reserve your spot for an unforgettable dining experience</p>
+      </div>
+    </section>
+
+    <!-- 2. RESERVATION INFO & FORM SECTION -->
+    <section class="reservation-section">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-utensils"></i> Make a Reservation</h2>
+        <p class="section-sub">Choose your date, time &amp; seating preference for instant table booking</p>
+
+        <div class="contact-wrap">
+          <!-- Booking Guidelines & Info Cards -->
+          <div class="contact-info-grid">
+            <div class="info-card">
+              <i class="fa-solid fa-clock"></i>
+              <h3>Dining Hours</h3>
+              <p>Lunch: 12:00 PM – 4:00 PM<br>Dinner: 6:00 PM – 11:30 PM (Daily)</p>
+            </div>
+
+            <div class="info-card">
+              <i class="fa-solid fa-phone-volume"></i>
+              <h3>Instant Phone Booking</h3>
+              <p>For same-hour or large group tables (10+ guests), call <strong>+92 300 1234567</strong>.</p>
+            </div>
+
+            <div class="info-card">
+              <i class="fa-solid fa-hourglass-half"></i>
+              <h3>Table Hold Policy</h3>
+              <p>We hold reserved tables for up to 20 minutes past your scheduled arrival time.</p>
+            </div>
+
+            <div class="info-card">
+              <i class="fa-solid fa-square-parking"></i>
+              <h3>Complimentary Valet</h3>
+              <p>Free valet parking is available right outside our Food Street entrance.</p>
+            </div>
+          </div>
+
+          <!-- Reservation Form -->
+          <div class="form-box">
+            <form id="reservation-form" action="#" method="post">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-name"><i class="fa-solid fa-user"></i> Full Name</label>
+                  <input type="text" id="res-name" name="full_name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-phone"><i class="fa-solid fa-phone"></i> Phone Number</label>
+                  <input type="tel" id="res-phone" name="phone" placeholder="+92 300 1234567" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="res-email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                <input type="email" id="res-email" name="email" placeholder="Enter your email" required>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-date"><i class="fa-solid fa-calendar-days"></i> Date</label>
+                  <input type="date" id="res-date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-time"><i class="fa-solid fa-clock"></i> Time</label>
+                  <input type="time" id="res-time" name="time" value="20:00" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-guests"><i class="fa-solid fa-users"></i> Number of Guests</label>
+                  <select id="res-guests" name="guests" required>
+                    <option value="1 Person">1 Person</option>
+                    <option value="2 People" selected>2 People</option>
+                    <option value="3 People">3 People</option>
+                    <option value="4 People">4 People</option>
+                    <option value="6 People">6 People (Family Booth)</option>
+                    <option value="8+ People">8+ People (Group Table)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-seating"><i class="fa-solid fa-chair"></i> Seating Area</label>
+                  <select id="res-seating" name="seating">
+                    <option value="Main Dining Hall">Main Dining Hall</option>
+                    <option value="Family Lounge">Family Lounge</option>
+                    <option value="Rooftop Terrace">Rooftop Terrace</option>
+                    <option value="Private Corner">Private Corner</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="res-occasion"><i class="fa-solid fa-champagne-glasses"></i> Occasion (Optional)</label>
+                <select id="res-occasion" name="occasion">
+                  <option value="Casual Dining">Casual Dining</option>
+                  <option value="Birthday Celebration">Birthday Celebration</option>
+                  <option value="Anniversary Dinner">Anniversary Dinner</option>
+                  <option value="Business Meeting">Business Lunch / Dinner</option>
+                  <option value="Family Gathering">Family Gathering</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="res-request"><i class="fa-solid fa-comment-dots"></i> Special Request</label>
+                <textarea id="res-request" name="special_request" rows="3" placeholder="High chair, dietary preferences, cake arrangement, etc."></textarea>
+              </div>
+
+              <button type="submit" class="btn">
+                <i class="fa-solid fa-calendar-check"></i> Confirm Reservation
+              </button>
+
+              <!-- Dynamic Reservation Confirmation Alert -->
+              <div class="form-alert" id="reservation-alert" role="status">
+                <i class="fa-solid fa-circle-check"></i>
+                <span id="reservation-msg">Your table has been reserved! We look forward to hosting you.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SEATING & DINING OPTIONS -->
+    <section class="seating-section alt-bg">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-couch"></i> Seating Experiences</h2>
+        <p class="section-sub">Pick the atmosphere that matches your evening</p>
+
+        <div class="grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-utensils"></i>
+            </div>
+            <h3>Main Dining Hall</h3>
+            <p>Vibrant, warm ambiance with comfortable booth seating ideal for couples and friends.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-cloud-moon"></i>
+            </div>
+            <h3>Rooftop Terrace</h3>
+            <p>Open-air evening dining with ambient lights and a scenic view of historic Food Street.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-people-roof"></i>
+            </div>
+            <h3>Private Family Lounge</h3>
+            <p>Quiet, spacious seating designed for large family gatherings, birthdays, and celebrations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CTA BANNER -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2><i class="fa-solid fa-book-open"></i> Want to Browse Dishes First?</h2>
+        <p>Check out our chef's signature steaks, wood-fired pizzas, and special combo deals before you arrive.</p>
+        <div class="hero-buttons">
+          <a href="menu.html" class="btn"><i class="fa-solid fa-book-open"></i> Explore Full Menu</a>
+          <a href="gallery.html" class="btn btn-secondary"><i class="fa-solid fa-images"></i> View Dining Gallery</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <a href="index.html" class="footer-logo">
+          <i class="fa-solid fa-utensils"></i>
+          <span>Delicious Bites</span>
+        </a>
+        <p>Serving happiness on every plate since 2010.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-link"></i> Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+          <li><a href="menu.html"><i class="fa-solid fa-angle-right"></i> Menu</a></li>
+          <li><a href="gallery.html"><i class="fa-solid fa-angle-right"></i> Gallery</a></li>
+          <li><a href="reservation.html"><i class="fa-solid fa-angle-right"></i> Reservation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-headset"></i> Information</h3>
+        <ul class="footer-links">
+          <li><a href="chefs.html"><i class="fa-solid fa-angle-right"></i> Chefs</a></li>
+          <li><a href="testimonials.html"><i class="fa-solid fa-angle-right"></i> Reviews</a></li>
+          <li><a href="blog.html"><i class="fa-solid fa-angle-right"></i> Blog</a></li>
+          <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact</a></li>
+          <li><a href="faq.html"><i class="fa-solid fa-angle-right"></i> FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-address-book"></i> Contact Info</h3>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> 123 Food Street, Lahore</li>
+          <li><i class="fa-solid fa-phone"></i> +92 300 1234567</li>
+          <li><i class="fa-solid fa-envelope"></i> info@deliciousbites.com</li>
+          <li><i class="fa-solid fa-clock"></i> Mon - Sun: 12:00 PM - 11:30 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p><i class="fa-regular fa-copyright"></i> 2026 Delicious Bites. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu & Reservation Form Script -->
+  <script>
+    const menuToggle = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+    if (menuToggle && navLinks) {
+      menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+      });
+    }
+
+    // Prevent past dates in reservation picker
+    const dateInput = document.getElementById('res-date');
+    if (dateInput) {
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.min = today;
+      dateInput.value = today;
+    }
+
+    // Dynamic reservation confirmation message
+    const resForm = document.getElementById('reservation-form');
+    const resAlert = document.getElementById('reservation-alert');
+    const resMsg = document.getElementById('reservation-msg');
+
+    if (resForm && resAlert && resMsg) {
+      resForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('res-name').value.trim();
+        const date = document.getElementById('res-date').value;
+        const time = document.getElementById('res-time').value;
+        const guests = document.getElementById('res-guests').value;
+
+        resMsg.textContent = `Thank you, ${name}! Your table for ${guests} on ${date} at ${time} is confirmed.`;
+        resAlert.classList.add('show');
+      });
+    }
+  </script>
+
+</body>
+</html>
